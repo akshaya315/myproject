@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My JavaScript Project</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      font-size: 24px;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      background: #007bff;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      padding: 15px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🚀 My JavaScript Project
+  </header>
+
+  <main>
+    <h2>Welcome!</h2>
+    <p>This is a simple web page to run and test my JavaScript project.</p>
+
+    <button onclick="runProject()">Run Project</button>
+
+    <div id="output" style="margin-top:20px; font-size:18px; font-weight:bold;"></div>
+  </main>
+
+  <footer>
+    &copy; 2025 My Project
+  </footer>
+
+  <script>
+    // Your JavaScript code goes here
+    function runProject() {
+      document.getElementById("output").innerText = "JavaScript is running! ✅";
+      // You can add your project logic here
+    }
+  </script>
+</body>
+</html>

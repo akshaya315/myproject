@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowers Example</title>
+  <style>
+    /* Box only for the title */
+    .title-box {
+      width: fit-content;
+      margin: 20px auto;
+      padding: 15px;
+      border: 2px solid black;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+    /* Paragraph container for overlay */
+    .paragraph-container {
+      position: relative;  /* needed for absolute overlay */
+      width: 80%;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    /* Overlay image */
+    .overlay-image {
+      position: absolute;
+      top: 40px; 
+      right: 30px;   
+      width: 200px;
+      height: auto;
+      border: 3px solid black;
+      opacity: 0.4;  
+    }
+  </style>
+</head>
+<body>
+  <div class="title-box">
+    <h2>The World of Flowers</h2>
+  </div>
+  <div class="paragraph-container">
+    <p>
+      Flowers are one of the most beautiful creations of nature. They come in a wide variety of colors, 
+      shapes, and sizes, and are often admired for their fragrance and aesthetic appeal. 
+      From roses symbolizing love to lilies representing purity, every flower has its own meaning. 
+      Flowers not only add beauty to gardens and homes but also play an important role in pollination 
+      and the survival of many species. They are used in celebrations, religious rituals, decorations, 
+      and even in medicine. Some flowers bloom only during specific seasons, while others can be found 
+      throughout the year. The diversity of flowers across the world reminds us of the endless wonders 
+      of nature, making them a universal symbol of joy, peace, and positivity.
+    </p>
+    <img src="flower.jpg" alt="Flower" class="overlay-image">
+  </div>
+</body>
+</html>
